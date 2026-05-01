@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="xTeVe-Custom">
+	<channel id="CCTV1"><display-name>CCTV 1 综合</display-name></channel>
+	<channel id="CCTV2"><display-name>CCTV 2 财经</display-name></channel>
+	<channel id="CCTV3"><display-name>CCTV 3 综艺</display-name></channel>
+	<channel id="CCTV4"><display-name>CCTV 4 中文国际</display-name></channel>
+	<channel id="CCTV4 HD UR"><display-name>CCTV 4 国际欧洲</display-name></channel>
+	<channel id="CCTV4 HD AM"><display-name>CCTV 4 国际美洲</display-name></channel>
+	<channel id="CCTV5"><display-name>CCTV 5 体育</display-name></channel>
+	<channel id="CCTV5+"><display-name>CCTV 5+ 体育</display-name></channel>
+	<channel id="CCTV6"><display-name>CCTV 6 电影</display-name></channel>
+	<channel id="CCTV7"><display-name>CCTV 7 国防军事</display-name></channel>
+	<channel id="CCTV8"><display-name>CCTV 8 电视剧</display-name></channel>
+	<channel id="CCTV9"><display-name>CCTV 9 记录</display-name></channel>
+	<channel id="CCTV10"><display-name>CCTV 10 科教</display-name></channel>
+	<channel id="CCTV11"><display-name>CCTV 11 戏曲</display-name></channel>
+	<channel id="CCTV12"><display-name>CCTV 12 社会与法</display-name></channel>
+	<channel id="CCTV13"><display-name>CCTV 13 新闻</display-name></channel>
+	<channel id="CCTV14"><display-name>CCTV 14 少儿</display-name></channel>
+	<channel id="CCTV15"><display-name>CCTV 15 音乐</display-name></channel>
+	<channel id="CGTN"><display-name>CGTN 英语</display-name></channel>
+	<channel id="CGTN外语纪录"><display-name>CGTN 纪录</display-name></channel>
+	<channel id="CGTN西班牙语"><display-name>CGTN 西语</display-name></channel>
+	<channel id="CGTN法语"><display-name>CGTN 法语</display-name></channel>
+
+	<channel id="北京卫视"><display-name>北京卫视</display-name></channel>
+	<channel id="东方卫视"><display-name>东方卫视</display-name></channel>
+	<channel id="广东卫视"><display-name>广东卫视</display-name></channel>
+	<channel id="浙江卫视"><display-name>浙江卫视</display-name></channel>
+	<channel id="江苏卫视"><display-name>江苏卫视</display-name></channel>
+	<channel id="湖南卫视"><display-name>湖南卫视</display-name></channel>
+	<channel id="四川卫视"><display-name>四川卫视</display-name></channel>
+
+	<channel id="HBO HD"><display-name>HBO HD</display-name></channel>
+	<channel id="HBO Hits HD"><display-name>HBO Hits HD</display-name></channel>
+	<channel id="HBO Family HD"><display-name>HBO Family HD</display-name></channel>
+	<channel id="緯來體育台"><display-name>緯來體育台</display-name></channel>
+	<channel id="ViuTV"><display-name>ViuTV</display-name></channel>
+	<channel id="鳳凰衛視中文台"><display-name>鳳凰衛視中文台</display-name></channel>
+	<channel id="鳳凰衛視資訊台"><display-name>鳳凰衛視資訊台</display-name></channel>
+	<channel id="鳳凰衛視財經台"><display-name>鳳凰衛視財經台</display-name></channel>
+	<channel id="Now新聞台"><display-name>Now新聞台</display-name></channel>
+	<channel id="翡翠台"><display-name>翡翠台</display-name></channel>
+	<channel id="明珠台"><display-name>明珠台</display-name></channel>
+</tv>
